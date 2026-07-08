@@ -170,7 +170,7 @@ header {
 .search-wrap input {
   width: 100%; background: var(--bg); border: 1px solid var(--border); border-radius: 7px;
   padding: 7px 12px 7px 32px; font-family: 'Kanit', sans-serif; font-size: 13px; color: var(--text);
-  outline: none; transition: border-color .15s; -webkit-appearance: none;
+  outline: none; transition: border-color .15s; -webkit-appearance: none; appearance: none;
 }
 .search-wrap input::placeholder { color: var(--muted-2); }
 .search-wrap input:focus { border-color: var(--border-2); }
@@ -439,59 +439,59 @@ const SETS = [
     label: 'SET 1',
     items: [
       { name: 'ลาว EXTRA',          time: '08:25' },
-      { name: 'นิเคอิเช้า VIP',      time: '09:00' },
+      { name: 'นิเคอิ(เช้า) + VIP',      time: '09:00,09:25' },
       { name: 'ฮานอยอาเซียน',        time: '09:10' },
-      { name: 'นิเคอิเช้า',          time: '09:25' },
-      { name: 'จีนเช้า VIP',         time: '10:00' },
-      { name: 'จีนเช้า',             time: '10:20' },
+      
+      { name: 'จีน(เช้า) + VIP',         time: '10:00,10:20' },
+      
       { name: 'ลาว TV',              time: '10:25' },
-      { name: 'ฮั่งเส็งเช้า VIP',    time: '10:30' },
-      { name: 'ฮั่งเส็งเช้า',        time: '10:55' },
+      { name: 'ฮั่งเส็ง(เช้า) + VIP',    time: '10:30,10:55' },
+      
       { name: 'ฮานอย HD',            time: '11:10' },
-      { name: 'ไต้หวัน VIP',         time: '11:30' },
+      { name: 'ไต้หวัน + VIP',         time: '11:30,12:00' },
       { name: 'ลาวพิเศษรอบเที่ยง',   time: '11:30' },
-      { name: 'ไต้หวัน',             time: '12:00' },
+      
       { name: 'ฮานอยสตาร์',          time: '12:30' },
-      { name: 'เกาหลี VIP',          time: '12:30' },
-      { name: 'เกาหลี',              time: '13:00' },
-      { name: 'นิเคอิบ่าย',          time: '13:30' },
-      { name: 'นิเคอิบ่าย VIP',      time: '13:30' },
+      { name: 'เกาหลี + VIP',          time: '12:30,13:00' },
+      
+      
+      { name: 'นิเคอิ(บ่าย) + VIP',      time: '13:30' },
       { name: 'ลาว HD',              time: '14:00' },
-      { name: 'จีนบ่าย',             time: '14:00' },
+      
       { name: 'ฮานอย TV',            time: '14:30' },
-      { name: 'จีนบ่าย VIP',         time: '14:45' },
-      { name: 'ฮั่งเส็งบ่าย',        time: '15:00' },
-      { name: 'ฮั่งเส็งบ่าย VIP',    time: '15:00' },
+      { name: 'จีน(บ่าย) + VIP',         time: '14:00,14:45' },
+      
+      { name: 'ฮั่งเส็ง(บ่าย) + VIP',    time: '15:00' },
       { name: 'ลาวสตาร์',            time: '15:00' },
       { name: 'ไทยเย็น',             time: '15:00' },
-      { name: 'สิงคโปร์',            time: '16:00' },
+      
       { name: 'ฮานอยกาชาด',          time: '16:00' },
-      { name: 'สิงคโปร์ VIP',        time: '16:30' },
+      { name: 'สิงคโปร์ + VIP',        time: '16:00,16:30' },
       { name: 'ฮานอยพิเศษ',          time: '16:30' },
       { name: 'ฮานอยสามัคคี',        time: '17:00' },
       { name: 'อินเดีย',             time: '17:00' },
-      { name: 'ฮานอยปกติ',           time: '18:00' },
+      
       { name: 'มาเลย์',              time: '18:00' },
       { name: 'อียิปต์',             time: '19:00' },
-      { name: 'ฮานอย VIP',           time: '19:00' },
+      { name: 'ฮานอย + VIP',           time: '18:00,19:00' },
       { name: 'ฮานอยพัฒนา',          time: '19:30' },
-      { name: 'ลาวสามัคคี',          time: '20:00' },
+      { name: 'หวยลาวสามัคคี',           time: '20:00' },
       { name: 'ลาวพัฒนา',            time: '20:30' },
       { name: 'ลาวอาเซียน',          time: '21:00' },
       { name: 'ลาว VIP',             time: '21:00' },
       { name: 'ลาวสามัคคี VIP',      time: '21:30' },
       { name: 'ลาว STAR VIP',        time: '21:30' },
-      { name: 'อังกฤษ VIP',          time: '22:00' },
+      { name: 'อังกฤษ + VIP',          time: '22:00,23:00' },
       { name: 'ฮานอย EXTRA',         time: '22:30' },
-      { name: 'รัสเซีย',             time: '22:30' },
-      { name: 'เยอรมัน VIP',         time: '22:30' },
-      { name: 'อังกฤษ',              time: '23:00' },
-      { name: 'เยอรมัน',             time: '23:00' },
+      
+      { name: 'เยอรมัน + VIP',         time: '22:30,23:00' },
+      
+      
       { name: 'ลาวกาชาด',            time: '23:00' },
       { name: 'ยูโร',                time: '23:30' },
-      { name: 'รัสเซีย VIP',         time: '23:30' },
-      { name: 'ดาวโจนส์',            time: '04:00' },
-      { name: 'ดาวโจนส์ VIP',        time: '04:00' },
+      { name: 'รัสเซีย + VIP',         time: '22:30,23:30' },
+      
+      { name: 'ดาวโจนส์ + VIP',        time: '04:00' },
       { name: 'ดาวโจนส์ STAR',       time: '04:30' },
     ]
   },
@@ -527,23 +527,23 @@ const SETS = [
       { name: 'หวยลาวสตาร์',             time: '15:00' },
       { name: 'หวยฮานอยกาชาด',           time: '16:00' },
       { name: 'สิงคโปร์ VIP',            time: '16:30' },
-      { name: 'ฮานอยสามัคคี',            time: '17:00' },
       { name: 'ฮานอยพิเศษ',              time: '16:30' },
+      { name: 'ฮานอยสามัคคี',            time: '17:00' },
       { name: 'หวยมาเลย์',               time: '18:00' },
       { name: 'หวยฮานอย',                time: '18:00' },
       { name: 'ฮานอยพัฒนา',              time: '19:30' },
       { name: 'หวยฮานอย VIP',            time: '19:00' },
       { name: 'หวยลาวสามัคคี',           time: '20:00' },
-      { name: 'ลาวอาเซียน',              time: '21:00' },
+      { name: 'หวยลาวอาเซียน',              time: '21:00' },
       { name: 'หวยลาว VIP',              time: '21:00' },
       { name: 'หวยลาวสามัคคี VIP',       time: '21:30' },
       { name: 'หวยลาว STAR VIP',         time: '21:30' },
       { name: 'อังกฤษ VIP',              time: '22:00' },
       { name: 'หวยฮานอย Extra',          time: '22:30' },
       { name: 'ฮานอยดึก',               time: '23:00' },
+      { name: 'หวยลาวกาชาด',             time: '23:00' },
       { name: 'เยอรมัน VIP',             time: '22:30' },
       { name: 'ยูโร',                    time: '23:30' },
-      { name: 'หวยลาวกาขาด',             time: '23:00' },
       { name: 'รัสเซีย VIP',             time: '23:30' },
     ]
   }
