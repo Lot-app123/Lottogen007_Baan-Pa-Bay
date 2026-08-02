@@ -438,42 +438,37 @@ const SETS = [
   {
     label: 'SET 1',
     items: [
+      { name: 'ดาวโจนส์ + VIP',        time: '04:00' },
+      { name: 'ดาวโจนส์ STAR',       time: '04:30' },
       { name: 'ลาว EXTRA',          time: '08:25' },
       { name: 'นิเคอิ(เช้า) + VIP',      time: '09:00,09:25' },
       { name: 'ฮานอยอาเซียน',        time: '09:10' },
-      
       { name: 'จีน(เช้า) + VIP',         time: '10:00,10:20' },
-      
+      { name: 'ไทยเช้า',         time: '10:00' },
       { name: 'ลาว TV',              time: '10:25' },
       { name: 'ฮั่งเส็ง(เช้า) + VIP',    time: '10:30,10:55' },
-      
       { name: 'ฮานอย HD',            time: '11:10' },
       { name: 'ไต้หวัน + VIP',         time: '11:30,12:00' },
       { name: 'ลาวพิเศษรอบเที่ยง',   time: '11:30' },
-      
       { name: 'ฮานอยสตาร์',          time: '12:30' },
+      { name: 'ไทยเที่ยง',          time: '12:30' },
       { name: 'เกาหลี + VIP',          time: '12:30,13:00' },
-      
-      
       { name: 'นิเคอิ(บ่าย) + VIP',      time: '13:30' },
       { name: 'ลาว HD',              time: '14:00' },
-      
       { name: 'ฮานอย TV',            time: '14:30' },
+      { name: 'ไทยบ่าย',            time: '14:30' },
       { name: 'จีน(บ่าย) + VIP',         time: '14:00,14:45' },
-      
       { name: 'ฮั่งเส็ง(บ่าย) + VIP',    time: '15:00' },
       { name: 'ลาวสตาร์',            time: '15:00' },
-      { name: 'ไทยเย็น',             time: '15:00' },
-      
+      { name: 'ไทยเย็น',             time: '15:00' }, 
       { name: 'ฮานอยกาชาด',          time: '16:00' },
       { name: 'สิงคโปร์ + VIP',        time: '16:00,16:30' },
       { name: 'ฮานอยพิเศษ',          time: '16:30' },
       { name: 'ฮานอยสามัคคี',        time: '17:00' },
       { name: 'อินเดีย',             time: '17:00' },
-      
       { name: 'มาเลย์',              time: '18:00' },
-      { name: 'อียิปต์',             time: '19:00' },
       { name: 'ฮานอย + VIP',           time: '18:00,19:00' },
+      { name: 'อียิปต์',             time: '19:00' },
       { name: 'ฮานอยพัฒนา',          time: '19:30' },
       { name: 'หวยลาวสามัคคี',           time: '20:00' },
       { name: 'ลาวพัฒนา',            time: '20:30' },
@@ -483,16 +478,10 @@ const SETS = [
       { name: 'ลาว STAR VIP',        time: '21:30' },
       { name: 'อังกฤษ + VIP',          time: '22:00,23:00' },
       { name: 'ฮานอย EXTRA',         time: '22:30' },
-      
       { name: 'เยอรมัน + VIP',         time: '22:30,23:00' },
-      
-      
       { name: 'ลาวกาชาด',            time: '23:00' },
       { name: 'ยูโร',                time: '23:30' },
       { name: 'รัสเซีย + VIP',         time: '22:30,23:30' },
-      
-      { name: 'ดาวโจนส์ + VIP',        time: '04:00' },
-      { name: 'ดาวโจนส์ STAR',       time: '04:30' },
     ]
   },
   {
@@ -603,7 +592,7 @@ function renderList() {
     row.className = 'lottery-row' + (isChecked ? ' checked' : '');
     row.innerHTML = `
       <div class="cb-wrap">
-        <input type="checkbox" name="lottery_type" value="${item.name}"${isChecked ? ' checked' : ''}>
+        <input type="checkbox" name="lottery_type" value="${item.time}|${item.name}"${isChecked ? ' checked' : ''}>
         <div class="cb-box">
           <svg width="9" height="7" viewBox="0 0 10 8" fill="none">
             <path d="M1 4l3 3 5-6" stroke="#0a0b0f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
